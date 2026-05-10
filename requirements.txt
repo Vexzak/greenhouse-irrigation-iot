@@ -1,0 +1,11 @@
+# IoT Greenhouse Controller - Python Dependencies
+# Install with: pip3 install -r requirements.txt
+
+# DHT Sensor Reading
+Adafruit_DHT==1.4.4
+
+# MQTT Communication
+paho-mqtt==1.6.1
+
+# GPIO Control (usually pre-installed on Raspberry Pi OS)
+RPi.GPIO==0.7.0
